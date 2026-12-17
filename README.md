@@ -2,7 +2,7 @@
 
 **A structured AI software delivery pipeline for small projects. Run free with local models or fast with cloud APIs.**
 
-ProductTeam turns a product concept into a PRD, sprint plan, implementation passes, evaluation passes, and documentation. It is designed for supervised use, with state persistence, recovery tools, and optional approval gates. You describe a concept in plain English. Seven AI agents handle the stages — with three human approval gates where you confirm intent, scope, and readiness. Choose between free local AI (Ollama) or fast cloud APIs (Anthropic, OpenAI, Google Gemini) -- an interactive wizard helps you pick.
+ProductTeam turns a product concept into a PRD, sprint plan, implementation passes, evaluation passes, and documentation. It is designed for supervised use, with state persistence, recovery tools, and optional approval gates. You describe a concept in plain English. Eight AI agents handle the stages — with three human approval gates where you confirm intent, scope, and readiness. Choose between free local AI (Ollama) or fast cloud APIs (Anthropic, OpenAI, Google Gemini) -- an interactive wizard helps you pick.
 
 The builder never grades its own work. A separate, skeptical evaluator reads the code, runs the tests, and tries to break things. Code ships only when the evaluator says PASS — not when the builder says "done."
 
@@ -28,7 +28,7 @@ These two projects come from the same author and look similar at first glance �
 | | What it does | Best for |
 |---|---|---|
 | **[AgentSuite](https://github.com/scottconverse/AgentSuite)** | 7 reasoning agents (Founder, Design, Product, Engineering, Marketing, Trust/Risk, CIO) produce **reusable artifacts**: brand systems, brief libraries, voice guides, prompt templates, engineering specs. Python package + MCP server. The output is a persistent specification kernel that feeds every future AI session. | Technical founders and developers building inside AI-native IDEs (Claude Code, Cowork, Codex) who are frustrated that every session re-drifts on voice and re-argues settled decisions. You want a kernel that remembers, not one-off generations. |
-| **[productteam](https://github.com/scottconverse/productteam)** | 7-agent software delivery pipeline: concept → PRD → sprint plan → implementation passes → evaluation passes → documentation. The builder never grades its own work; a skeptical evaluator runs tests and tries to break things. Local (Ollama) or cloud (Anthropic / OpenAI / Gemini). Three human gates confirm intent, scope, readiness. | Anyone shipping a small project who wants the agent stack to write the **code**, not the spec. PRD-to-shipped-and-tested in supervised passes. State persistence + recovery tools for long runs. |
+| **[productteam](https://github.com/scottconverse/productteam)** | 8-agent software delivery pipeline: concept → PRD → sprint plan → implementation passes → evaluation passes → documentation. The builder never grades its own work; a skeptical evaluator runs tests and tries to break things. Local (Ollama) or cloud (Anthropic / OpenAI / Gemini). Three human gates confirm intent, scope, readiness. | Anyone shipping a small project who wants the agent stack to write the **code**, not the spec. PRD-to-shipped-and-tested in supervised passes. State persistence + recovery tools for long runs. |
 
 **TL;DR.** AgentSuite produces *specifications and artifacts*. productteam produces *running code*. They compose well: use AgentSuite to define the brand / voice / spec kernel, then hand it to productteam (or a human dev team) to build.
 

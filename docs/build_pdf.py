@@ -388,7 +388,7 @@ def build_pdf(output_path: str):
     # ── 2. Pipeline Architecture ──
     story.append(Paragraph("2. Pipeline Architecture", style_h1))
     story.append(Paragraph(
-        "The pipeline transforms a product concept into working code through seven "
+        "The pipeline transforms a product concept into working code through eight "
         "specialized agents. Three human approval gates let you confirm intent, scope, "
         "and readiness. The builder never grades its own work -- a separate, skeptical "
         "evaluator does.",
